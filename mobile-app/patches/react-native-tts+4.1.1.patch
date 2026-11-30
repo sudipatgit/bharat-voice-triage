@@ -1,0 +1,47 @@
+diff --git a/node_modules/react-native-tts/android/.gradle/9.8.1/checksums/checksums.lock b/node_modules/react-native-tts/android/.gradle/9.8.1/checksums/checksums.lock
+new file mode 100644
+index 0000000..e4d6e97
+Binary files /dev/null and b/node_modules/react-native-tts/android/.gradle/9.8.1/checksums/checksums.lock differ
+diff --git a/node_modules/react-native-tts/android/.gradle/9.8.1/fileChanges/last-build.bin b/node_modules/react-native-tts/android/.gradle/9.8.1/fileChanges/last-build.bin
+new file mode 100644
+index 0000000..f76dd23
+Binary files /dev/null and b/node_modules/react-native-tts/android/.gradle/9.8.1/fileChanges/last-build.bin differ
+diff --git a/node_modules/react-native-tts/android/.gradle/9.8.1/fileHashes/fileHashes.bin b/node_modules/react-native-tts/android/.gradle/9.8.1/fileHashes/fileHashes.bin
+new file mode 100644
+index 0000000..4bc516b
+Binary files /dev/null and b/node_modules/react-native-tts/android/.gradle/9.8.1/fileHashes/fileHashes.bin differ
+diff --git a/node_modules/react-native-tts/android/.gradle/9.8.1/fileHashes/fileHashes.lock b/node_modules/react-native-tts/android/.gradle/9.8.1/fileHashes/fileHashes.lock
+new file mode 100644
+index 0000000..7c1a27b
+Binary files /dev/null and b/node_modules/react-native-tts/android/.gradle/9.8.1/fileHashes/fileHashes.lock differ
+diff --git a/node_modules/react-native-tts/android/.gradle/9.8.1/gc.properties b/node_modules/react-native-tts/android/.gradle/9.8.1/gc.properties
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-tts/android/.gradle/buildOutputCleanup/buildOutputCleanup.lock b/node_modules/react-native-tts/android/.gradle/buildOutputCleanup/buildOutputCleanup.lock
+new file mode 100644
+index 0000000..075d850
+Binary files /dev/null and b/node_modules/react-native-tts/android/.gradle/buildOutputCleanup/buildOutputCleanup.lock differ
+diff --git a/node_modules/react-native-tts/android/.gradle/buildOutputCleanup/cache.properties b/node_modules/react-native-tts/android/.gradle/buildOutputCleanup/cache.properties
+new file mode 100644
+index 0000000..92bd6c2
+--- /dev/null
++++ b/node_modules/react-native-tts/android/.gradle/buildOutputCleanup/cache.properties
+@@ -0,0 +1,2 @@
++#Mon Nov 16 09:47:41 IST 2026
++gradle.version=9.8.1
+diff --git a/node_modules/react-native-tts/android/.gradle/vcs-1/gc.properties b/node_modules/react-native-tts/android/.gradle/vcs-1/gc.properties
+new file mode 100644
+index 0000000..e69de29
+diff --git a/node_modules/react-native-tts/android/build.gradle b/node_modules/react-native-tts/android/build.gradle
+index dbbe046..9d70cdf 100644
+--- a/node_modules/react-native-tts/android/build.gradle
++++ b/node_modules/react-native-tts/android/build.gradle
+@@ -4,7 +4,7 @@ def safeExtGet(prop, fallback) {
+ 
+ buildscript {
+     repositories {
+-        jcenter()
++        mavenCentral()
+     }
+ 
+     dependencies {

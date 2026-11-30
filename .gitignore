@@ -1,0 +1,16 @@
+# Secret Environment Variables
+.env
+backend/.env
+
+# Dependencies
+node_modules/
+backend/node_modules/
+mobile-app/node_modules/
+
+# Temporary uploaded audio files
+backend/uploads/
+
+# OS & Build artifacts
+.DS_Store
+mobile-app/android/app/build/
+mobile-app/ios/Pods/
